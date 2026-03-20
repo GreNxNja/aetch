@@ -1,5 +1,7 @@
 ## aetch
 
+Pretty cool idea fr fr ngl also o7 Anshu 
+
 this is a personal project that started from a very real conversation,
 
 a client once reached out with a simple but powerful idea
